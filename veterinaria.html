@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veterinaria VS 🐾</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f8ff;
+    color: #333;
+}
+
+header {
+    background: #20b2aa;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav {
+    background: #168f89;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d0fffa;
+}
+
+.hero {
+    background: linear-gradient(#0005, #0005),
+    url('https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #20b2aa;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0002;
+    padding-bottom: 18px;
+    transition: transform .2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 12px;
+    color: #168f89;
+}
+
+.card p {
+    padding: 0 12px 12px;
+}
+
+.precio {
+    font-size: 19px;
+    font-weight: bold;
+    color: #168f89;
+}
+
+.btn {
+    display: block;
+    width: 85%;
+    margin: 10px auto;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #20b2aa;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #168f89;
+}
+
+.carrito {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 45px;
+    box-shadow: 0 3px 12px #0002;
+}
+
+#listaCarrito {
+    list-style: none;
+}
+
+#listaCarrito li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+    flex-wrap: wrap;
+}
+
+.controles {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.controles button {
+    border: none;
+    background: #20b2aa;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.controles .eliminar {
+    background: #e74c3c;
+}
+
+.total {
+    text-align: right;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #168f89;
+}
+
+.whatsapp {
+    background: #25d366;
+    margin-top: 20px;
+}
+
+.whatsapp:hover {
+    background: #1da851;
+}
+
+.vaciar {
+    background: #e74c3c;
+}
+
+footer {
+    background: #20b2aa;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    #listaCarrito li {
+        align-items: flex-start;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Veterinaria VS 🐾</h1>
+    <p>Cuidamos a tu mejor amigo</p>
+</header>
+
+<nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#productos">Productos</a>
+    <a href="#carrito">Carrito 🛒</a>
+</nav>
+
+<section class="hero">
+    <h2>¡Tu mascota en las mejores manos!</h2>
+</section>
+
+<div class="container">
+
+<section id="servicios">
+    <h2>Nuestros Servicios</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=600&q=80" alt="Consulta veterinaria">
+            <h3>Consulta General</h3>
+            <p>Revisión completa de la salud de tu mascota.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" alt="Vacunación">
+            <h3>Vacunación</h3>
+            <p>Protegemos a tu mascota con sus vacunas.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=600&q=80" alt="Peluquería">
+            <h3>Peluquería y Baño</h3>
+            <p>Dejamos a tu peludito limpio y hermoso.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="productos" style="margin-top:50px">
+    <h2>Nuestros Productos</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=600&q=80" alt="Alimento para perro">
+            <h3>Alimento para Perro</h3>
+            <p class="precio">$35.000</p>
+            <button class="btn" onclick="agregar('Alimento para Perro',35000)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&q=80" alt="Alimento para gato">
+            <h3>Alimento para Gato</h3>
+            <p class="precio">$32.000</p>
+            <button class="btn" onclick="agregar('Alimento para Gato',32000)">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=600&q=80" alt="Juguete para mascota">
+            <h3>Juguete para Mascota</h3>
+            <p class="precio">$18.000</p>
+            <button class="btn" onclick="agregar('Juguete para Mascota',18000)">
+                Agregar al carrito
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section id="carrito" class="carrito">
+
+    <h2>🛒 Mi Carrito</h2>
+
+    <ul id="listaCarrito">
+        <li>Tu carrito está vacío.</li>
+    </ul>
+
+    <div class="total">
+        Total: <span id="total">$0</span>
+    </div>
+
+    <button class="btn vaciar" onclick="vaciarCarrito()">
+        Vaciar carrito
+    </button>
+
+    <button class="btn whatsapp" onclick="enviarWhatsApp()">
+        Enviar pedido por WhatsApp
+    </button>
+
+</section>
+</div>
+
+<footer>
+    <h3>Veterinaria VS 🐾</h3>
+    <p>Todos los derechos reservados</p>
+    <p>Cuidamos a quienes más quieres ❤️</p>
+</footer>
+
+<script>
+
+let carrito = [];
+
+const formatoPrecio = valor =>
+    '$' + valor.toLocaleString('es-CO');
+
+function agregar(nombre, precio) {
+
+    let producto = carrito.find(item => item.nombre === nombre);
+
+    if(producto) {
+        producto.cantidad++;
+    } else {
+        carrito.push({
+            nombre: nombre,
+            precio: precio,
+            cantidad: 1
+        });
+    }
+
+    actualizarCarrito();
+}
+
+function actualizarCarrito() {
+
+    const lista = document.getElementById('listaCarrito');
+    const totalSpan = document.getElementById('total');
+
+    lista.innerHTML = '';
+
+    let total = 0;
+
+    if(carrito.length === 0) {
+        lista.textContent = 'Tu carrito está vacío.';
+    }
+
+    carrito.forEach((item, index) => {
+
+        let subtotal = item.precio * item.cantidad;
+        total += subtotal;
+
+        const li = document.createElement('li');
+
+        const info = document.createElement('span');
+        info.textContent =
+            item.nombre + ' - ' + formatoPrecio(subtotal);
+
+        const controles = document.createElement('div');
+        controles.className = 'controles';
+
+        const menos = document.createElement('button');
+        menos.textContent = '-';
+        menos.onclick = () => cambiarCantidad(index, -1);
+
+        const cantidad = document.createElement('span');
+        cantidad.textContent = item.cantidad;
+
+        const mas = document.createElement('button');
+        mas.textContent = '+';
+        mas.onclick = () => cambiarCantidad(index, 1);
+
+        const eliminar = document.createElement('button');
+        eliminar.textContent = 'Eliminar';
+        eliminar.className = 'eliminar';
+        eliminar.onclick = () => eliminarProducto(index);
+
+        controles.append(menos, cantidad, mas, eliminar);
+        li.append(info, controles);
+        lista.appendChild(li);
+    });
+
+    totalSpan.textContent = formatoPrecio(total);
+}
+
+function cambiarCantidad(index, cambio) {
+
+    carrito[index].cantidad += cambio;
+
+    if(carrito[index].cantidad <= 0) {
+        carrito.splice(index, 1);
+    }
+
+    actualizarCarrito();
+}
+
+function eliminarProducto(index) {
+    carrito.splice(index, 1);
+    actualizarCarrito();
+}
+
+function vaciarCarrito() {
+    carrito = [];
+    actualizarCarrito();
+}
+
+function enviarWhatsApp() {
+
+    if(carrito.length === 0) {
+        alert('Agrega productos antes de enviar tu pedido.');
+        return;
+    }
+
+    // CAMBIA ESTE NÚMERO POR EL WHATSAPP DE TU VETERINARIA
+    // Incluye el indicativo del país, sin + ni espacios.
+    const numeroVendedor = '573001234567';
+
+    let mensaje = '¡Hola! 🐾 Quiero realizar un pedido en Veterinaria VS:\n\n';
+
+    let total = 0;
+
+    carrito.forEach(item => {
+
+        let subtotal = item.precio * item.cantidad;
+
+        mensaje +=
+            item.nombre +
+            '\nCantidad: ' + item.cantidad +
+            '\nPrecio: ' + formatoPrecio(item.precio) +
+            '\nSubtotal: ' + formatoPrecio(subtotal) +
+            '\n\n';
+
+        total += subtotal;
+    });
+
+    mensaje += 'TOTAL DEL PEDIDO: ' + formatoPrecio(total);
+    mensaje += '\n\n¡Muchas gracias! 🐶🐱';
+
+    const url =
+        'https://wa.me/' +
+        numeroVendedor +
+        '?text=' +
+        encodeURIComponent(mensaje);
+
+    window.open(url, '_blank');
+}
+
+actualizarCarrito();
+
+</script>
+
+</body>
+</html>
